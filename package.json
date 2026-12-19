@@ -1,0 +1,1 @@
+{"description":"One sentence for the boss after forgetting an important meeting: the snoozed reminder got promoted.","engines":{"node":">=22"},"license":"MIT","name":"missing-meeting-excuse-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
